@@ -1,6 +1,8 @@
-# Cose da fare
+# DA FARE
 
-*aggiungere id  per aumentare manutenibilità su tutti gli elementi
-*rivalidare tutte le pagine css e html
-*
-*
+1) Login amministratore
+2) css per stampa 
+3) Relazione per deficienti
+4) Link breadcrumb
+5) Logo cliccabile
+6) Scopri di più
