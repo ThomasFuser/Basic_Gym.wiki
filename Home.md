@@ -1,12 +1,18 @@
-# today workin list
-OK--confermare estetica
-OK--immagini css staff tel/mail
-OK--immagini staff correzione bug
-OK--nuovo logo arancione: aggiunta immagine
--->risoluzione problema menu(LUCA)
--->finire stampa(THOMAS)
--->controllo compatibilità con browser(ENRICO)
--->validazione tutte le pagine
-OK--> ccs3 degrado elegante (ANNA)
--->xml:lang su tutte le pagine html(ENRICO)
--->push tu stable master
+### Benvenuti nella giuda di Basic Gym!
+
+Questa guida ha lo scopo di spiegare le scelte fatte dal team di sviluppo illustrandone quali sono i pregi e quali i limiti.
+
+Indice
+---
+
+* [Accessibilità e form](https://github.com/ThomasFuser/Basic_Gym/wiki/Accessibilit%C3%A0-e-form)
+* [Contenuto](https://github.com/ThomasFuser/Basic_Gym/wiki/Contenuto)
+* [Gestione e salvataggio dei dati] (https://github.com/ThomasFuser/Basic_Gym/wiki/Gestione-e-salvataggio-dei-dati)
+* [Presentazione](https://github.com/ThomasFuser/Basic_Gym/wiki/Presentazione)
+* [Struttura del sito] (https://github.com/ThomasFuser/Basic_Gym/wiki/Struttura-del-sito)
+* [Utenza del sito] (https://github.com/ThomasFuser/Basic_Gym/wiki/Utenza-del-sito)
+
+
+
+
+
