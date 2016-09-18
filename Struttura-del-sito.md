@@ -28,7 +28,7 @@ Di seguito è presente la struttura data al sito e, da come si può vedere, tutt
 
 ## public_html
 
-* index.html pagina che effettua il redirect alla pagina index.cgi.
+* `index.html` pagina che effettua il redirect alla pagina index.cgi.
 * **css**:
  + `style.css` css versione desktop e mobile.
  + `print.css` css per la stampa.
