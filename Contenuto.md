@@ -1,5 +1,3 @@
-## Contenuto
-
 ### XHTML Strict
 
 Poichè non era possibile fare assunzioni sui mezzi utilizzati dall’utenza si è utilizzato HTML Strict per massimizzare la retrocompatibilità.
