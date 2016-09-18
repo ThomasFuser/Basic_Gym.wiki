@@ -1,5 +1,3 @@
-## Gestione e salvataggio dei dati
-
 ### Lo schema dei dati
 
 Lo schema per i dati è stato modellato secondo il **modello "tende alla veneziana"** per consentire maggiore flessibilità e la possibilità di dichiarare più di un elemento radice. In questo modo un unico schema riusciva a raccogliere tutti i tipi necessari a modellare i dati.
