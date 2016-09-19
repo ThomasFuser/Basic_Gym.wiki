@@ -1,6 +1,4 @@
-## Presentazione
-
-### Schema dei colori
+## Schema dei colori
 
 **Colori safe**: I colori utilizzati nel sito sono esclusivamente colori safe, per massimizzare la resa del sito con ogni tipo di browser. In particolare sono stati usati
 
